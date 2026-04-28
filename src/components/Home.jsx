@@ -9,7 +9,7 @@ export default function Home({ goToLetter }) {
         animate={{ opacity: 1, y: 0 }}
         transition={{ duration: 1 }}
       >
-        🎉 Happy Birthday My Love 💖
+        🎉 Happy Birthday Big Sis Ize🥰❤️
       </motion.h1>
 
       <motion.p

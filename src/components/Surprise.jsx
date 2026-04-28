@@ -20,7 +20,10 @@ export default function Surprise({ goToHome }) {
     >
       <h1>🎉 SURPRISE 🎉</h1>
       <p>
-        Thank you for being my safe space, always. It may just be a small cake for now, but it comes with so much love until the day I can give you something even bigger. Have the most beautiful birthday.
+      On this day i pray for you, that God grants your earnest heart desires, may your life be a testament of God's goodness in this new age. You're are blessed beyond measures, may God water all that you have planted all these years and may you experience heavy and bountiful harvest, may the favour of God envelope this phase. May your path be made straight and your head lifted above your enemies! May the heavens be open onto you and the confetti of the love of God fall on you. In Jesus name, Amen!!!!
+                Great Onize✨
+
+Oyaaaaaa Today Na Your Day Do Shakara💃🏽💁🏽‍♀️🥂
       </p>
 
       <button className="btn" onClick={goToHome}>

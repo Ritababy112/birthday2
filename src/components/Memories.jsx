@@ -9,12 +9,16 @@ const images = [
   "/images/3.jpeg",
   "/images/4.jpeg",
   "/images/5.jpeg",
-  "/images/6.jpeg",
   "/images/7.jpeg",
+  "/images/8.jpeg",
+  "/images/11.jpeg",
+  "/images/12.jpeg",
+  "/images/13.jpeg",
+  "/images/14.jpeg",
 ];
 
 const videos = [
-  "/videos/0.mp4",
+
   "/videos/1.mp4",
   "/videos/2.mp4",
   "/videos/3.mp4",
@@ -23,7 +27,10 @@ const videos = [
   "/videos/6.mp4",
   "/videos/7.mp4",
   "/videos/8.mp4",
-  "/videos/9.mp4",
+  "/videos/9.mp4", 
+   "/videos/10.mp4",
+    "/videos/11.mp4",
+      "/videos/12.mp4",
 ];
 
 
@@ -82,7 +89,7 @@ export default function Memories({ goToSurprise }) {
       )}
 
       {/* VIDEO SLIDER */}
-      <h2>🎬 Our Videos</h2>
+      <h2>🎬 Your Videos</h2>
 
     <div className="slider">
 
@@ -99,7 +106,7 @@ export default function Memories({ goToSurprise }) {
     setSelected({ type: "video", src: videos[vidIndex] });
   }}
 >
-  <source src={videos[vidIndex]} type="video/mp4" />
+  <source src={videos[vidIndex]} />
 </video>
 
   <div className="play-overlay">▶</div>
